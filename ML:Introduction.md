@@ -1,11 +1,11 @@
 ### 목차
-- [머신러닝이란?](#머신러닝이란?)
-- [지도학습](#지도학습(Supervised-Learning))
-  - [회귀문제](#회귀-문제(regression))
-  - [분류문제](#분류-문제(classification))
-- [비지도학습](#비지도학습(Unsupervised-Learning))
-  - [클러스터링 알고리즘](#클러스터링-알고리즘(Clustering))
-  - [칵테일파티 알고리즘](#칵테일-파티-알고리즘(non-clustering))
+- [머신러닝이란?](#머신러닝이란)
+- [지도학습](#지도학습Supervised-Learning)
+  - [회귀문제](#회귀-문제regression)
+  - [분류문제](#분류-문제classification)
+- [비지도학습](#비지도학습Unsupervised-Learning)
+  - [클러스터링 알고리즘](#클러스터링-알고리즘Clustering)
+  - [칵테일파티 알고리즘](#칵테일-파티-알고리즘non-clustering)
 
 # 머신러닝이란?
 
