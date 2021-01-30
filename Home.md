@@ -1,3 +1,5 @@
 Welcome to the coursera-machine-leaning wiki!
 
-* 1주차 [ML:Introduction](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Introduction)
+* 1주차 
+  - [ML:Introduction](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Introduction)
+  - [ML:Linear Regression with One Variable](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Linear-Regression-with-One-Variable)
