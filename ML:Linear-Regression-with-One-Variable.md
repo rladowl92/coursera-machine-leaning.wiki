@@ -29,3 +29,13 @@ h(θ) function: θ0=2, θ1=2 이면 hθ(x)=2+2x 이다.
 비용함수는 오차함수의 제곱이라고도 불린다.
 
 목표 : 비용함수의 값을 최소화 
+
+
+
+***
+
+Q)
+![image](https://user-images.githubusercontent.com/36468143/106426525-1c2e9e80-64a9-11eb-80bd-34688ac14793.png)
+![image](https://user-images.githubusercontent.com/36468143/106426562-2e104180-64a9-11eb-879a-7dbbfe65c5d1.png)
+
+J(0)= (1-0)^2 + (2-0)^2 + (3-0)^2 = 1+4+9 = 14/2*3 = **14/6**
