@@ -39,3 +39,8 @@ Q)
 ![image](https://user-images.githubusercontent.com/36468143/106426562-2e104180-64a9-11eb-879a-7dbbfe65c5d1.png)
 
 J(0)= (1-0)^2 + (2-0)^2 + (3-0)^2 = 1+4+9 = 14/2*3 = **14/6**
+
+
+***
+![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/fph0S5tTEeajtg5TyD0vYA_9b28bdfeb34b2d4914d0b64903735cf1_Screenshot-2016-10-26-01.09.05.png?expiry=1612310400000&hmac=rzDhLUDkK4JwFIxQCqlZ5Tq0BJq-BNP_mZQL77lRdL4)
+* cost function 의 최소값이 1이므로  θ1=1
