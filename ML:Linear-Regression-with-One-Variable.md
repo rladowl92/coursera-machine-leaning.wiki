@@ -3,7 +3,7 @@
 - [가설함수](#가설함수The-Hypothesis-Function)
 - [비용함수](#비용함수Cost-Function)
 - [Quiz](#Quiz)
-- [등고선 그래프](#Jθ0,θ1의-등고선-그래프A-contour-plot)
+- [등고선 그래프](#J0,1의-등고선-그래프A-contour-plot)
 
 # 표기법
 - m : 학습 예제의 수
