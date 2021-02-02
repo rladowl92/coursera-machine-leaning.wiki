@@ -1,7 +1,7 @@
 ### 목차
 - [기울기하강](#기울기하강Gradient-Descent-Algorithm)
 - [선형회귀의 기울기하강](#선형회귀의-기울기하강Gradient-Descent-for-Linear-Regression)
-
+- [Quiz](#Quiz)
 
 # 기울기하강(Gradient Descent Algorithm)
 다음은 J(θ0,θ1)의 등고선그래프이다.
@@ -27,4 +27,11 @@ cost가 가장 낮은 지역을 찾기위해 임의의 지점에서 출발하여
 
 업데이트 된 θ0을 θ1에 적용해서 계산할 경우 완전히 다른 결과가 나온다.
 
+# Quiz
+![image](https://user-images.githubusercontent.com/36468143/106576568-a5fd6b00-6580-11eb-9328-a7ea28defc59.png)
 
+θ0=1, θ1=2, J=0
+
+θ0 = θ0 + √θ0θ1 = 1+√2
+
+θ1 = θ1 + √θ0θ1 = 2+√2
