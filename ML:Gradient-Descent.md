@@ -12,7 +12,7 @@ cost가 가장 낮은 지역을 찾기위해 임의의 지점에서 출발하여
  
 ![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/bn9SyaDIEeav5QpTGIv-Pg_0d06dca3d225f3de8b5a4a7e92254153_Screenshot-2016-11-01-23.48.26.png?expiry=1612396800000&hmac=BrJQ0jOJarBHO4DKsVMpkJC43CdC86JpYIRneJ5CEcE)
 
-기울기 하강 알고리즘은 다음과 같이 표현한다. (알파는 기울기, 그 옆은 미분계수)
+기울기 하강 알고리즘은 다음과 같이 표현한다. (알파는 훈련비율, 그 옆은 미분계수)
 
 ![image](https://user-images.githubusercontent.com/36468143/106574757-a72d9880-657e-11eb-8db7-827b49ef2246.png)
 
