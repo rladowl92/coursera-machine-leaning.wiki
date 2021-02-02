@@ -44,12 +44,15 @@ J(0)= (1-0)^2 + (2-0)^2 + (3-0)^2 = 1+4+9 = 14/2*3 = **14/6**
 
 
 ***
-J(θ)
+### J(θ)의 그래프
 
 ![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/fph0S5tTEeajtg5TyD0vYA_9b28bdfeb34b2d4914d0b64903735cf1_Screenshot-2016-10-26-01.09.05.png?expiry=1612310400000&hmac=rzDhLUDkK4JwFIxQCqlZ5Tq0BJq-BNP_mZQL77lRdL4)
 * cost function 의 최소값이 1이므로  θ=1
 
-# J(θ0,θ1)의 등고선 그래프(Contour Plot)
+# 등고선 그래프(Contour Plot)
+가설함수의 파라미터가 2개가 되면 (2차함수) 비용함수의 그래프는 등고선그래프로 표현할수있다.
+
+J(θ0,θ1)의 등고선 그래프
 
 ![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/26RZhJ34EeaiZBL80Yza_A_0f38a99c8ceb8aa5b90a5f12136fdf43_Screenshot-2016-10-29-01.14.57.png?expiry=1612310400000&hmac=7JYEGDZ5cCebKrY-rKZ9tmNMmMUayoRPhnm7xy3TEWc)
 
