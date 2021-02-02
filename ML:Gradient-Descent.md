@@ -30,7 +30,7 @@ cost가 가장 낮은 지역을 찾기위해 임의의 지점에서 출발하여
 # Quiz
 ![image](https://user-images.githubusercontent.com/36468143/106576568-a5fd6b00-6580-11eb-9328-a7ea28defc59.png)
 
-θ0=1, θ1=2, J=0
+θ0=1, θ1=2
 
 θ0 = θ0 + √θ0θ1 = 1+√2
 
