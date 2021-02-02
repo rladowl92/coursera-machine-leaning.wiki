@@ -2,6 +2,7 @@
 - [기울기하강](#기울기하강Gradient-Descent-Algorithm)
 - [선형회귀의 기울기하강](#선형회귀의-기울기하강Gradient-Descent-for-Linear-Regression)
 - [Quiz](#Quiz)
+- [알파값](#알파값)
 
 # 기울기하강(Gradient Descent Algorithm)
 다음은 J(θ0,θ1)의 등고선그래프이다.
@@ -35,3 +36,21 @@ cost가 가장 낮은 지역을 찾기위해 임의의 지점에서 출발하여
 θ0 = θ0 + √θ0θ1 = 1+√2
 
 θ1 = θ1 + √θ0θ1 = 2+√2
+
+
+
+J(θ1)의 그래프를 보자.
+
+![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/SMSIxKGUEeav5QpTGIv-Pg_ad3404010579ac16068105cfdc8e950a_Screenshot-2016-11-03-00.05.06.png?expiry=1612396800000&hmac=EU4lmW_qQT7_8uYUTKTp-NwW_SOoj-mw6UL09y9R25U)
+
+기울기(탄젠트 값)를 구해주는게 미분계수이다.
+
+미분 계수가 양수이면 θ1는 감소하고 미분계수가 음수이면 θ1는 증가하여 결국 가장 낮은 지점으로 가게된다.
+
+# 알파값
+
+![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/UJpiD6GWEeai9RKvXdDYag_3c3ad6625a2a4ec8456f421a2f4daf2e_Screenshot-2016-11-03-00.05.27.png?expiry=1612396800000&hmac=HUYvXmtlCpWl3f8rzLcJ5e7PHredmUJNveg8F5sL0EE)
+
+알파값이 너무 작으면 기울기 하강이 너무 느려지고 알파값이 너무 커지면 최솟값으로부터 오히려 멀어지게 된다.
+
+기울기가 줄어듦에 따라 각 스텝의 길이가 줄어들게 되므로 알파값은 줄일 필요가 없다.
