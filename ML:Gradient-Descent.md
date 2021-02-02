@@ -3,6 +3,8 @@
 - [선형회귀의 기울기하강](#선형회귀의-기울기하강Gradient-Descent-for-Linear-Regression)
 - [Quiz](#Quiz)
 - [알파값](#알파값)
+- [볼록함수](#볼록함수Convex-Function)
+- [집단기울기하강](#집단-기울기-하강Batch-Gradient-Descent)
 
 # 기울기하강(Gradient Descent Algorithm)
 다음은 J(θ0,θ1)의 등고선그래프이다.
@@ -60,3 +62,16 @@ J(θ1)의 그래프를 보자.
 따라서 알파값을 줄일 필요가 없다.
 
 지역최적값에 도달했다면 기울기는 0이 되고 미분계수가 0이므로 알파값은 0이 곱해져서 파라미터에 아무 영향을 끼칠수없다.
+
+# 볼록함수(Convex Function)
+선형회귀에서는 항상 이런 볼록함수만 나온다.
+
+![image](https://user-images.githubusercontent.com/36468143/106605905-c63f2100-65a4-11eb-9248-4b3ba6511bdd.png)
+
+따라서 기울기 하강은 항상 전역 최적값을 향하게 된다. (지역 최솟값x)
+
+
+# 집단 기울기 하강(Batch Gradient Descent)
+모든 기울기 하강의 단계를 포함한것
+
+
