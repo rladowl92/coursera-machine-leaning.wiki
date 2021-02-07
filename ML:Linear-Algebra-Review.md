@@ -1,6 +1,7 @@
 ### 목차
 - [행렬과 벡터](#행렬과-벡터Matrices-and-Vectors)
-
+- [행렬의 덧셈과 곱셈](#행렬의-덧셈과-곱셈Addition-and-Scalar-Multiplication)
+- [행렬과 벡터의 곱셈](#행렬과-벡터의-곱셈-Matrix-Vector-Multiplication)
 
 # 행렬과 벡터(Matrices and Vectors)
 <img src="https://user-images.githubusercontent.com/36468143/106710982-2cc24e80-663a-11eb-8e86-c6348166ff4c.png" width="50%">
@@ -14,3 +15,17 @@
 <img src="https://user-images.githubusercontent.com/36468143/107149931-ae014480-699e-11eb-9ecf-95c9d88ed8ef.png" width="20%">
 
 하나의 열 만을 가진 행렬을 벡터(Vector)라고 한다.
+
+# 행렬의 덧셈과 곱셈(Addition and Scalar Multiplication)
+<img src="https://user-images.githubusercontent.com/36468143/107150080-6333fc80-699f-11eb-819f-7cb5bceaed67.png" width="50%">
+
+행렬의 덧셈은 같은 크기의 행렬에서만 가능하며, 각 행열에 해당하는 원소끼리 더한다.
+
+스칼라(Scalar)는 실수를 의미한다.
+
+<img src="https://user-images.githubusercontent.com/36468143/107150177-ddfd1780-699f-11eb-8a8d-92848729f42f.png" width="50%">
+
+행렬과 스칼라의 곱셈은 교환법칙이 성립하며, 행렬의 모든 원소에 해당 실수를 곱하거나 나누면된다.
+
+# 행렬과 벡터의 곱셈 (Matrix-Vector Multiplication)
+
