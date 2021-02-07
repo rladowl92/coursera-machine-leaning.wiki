@@ -6,6 +6,8 @@
 - [행렬곱의 속성](#행렬곱의-속성Matrix-Multiplication-Properties)
   - [항등 행렬](#항등-행렬identity-matrix)
 - [역행렬과 전치행렬](#역행렬과-전치행렬Inverse-and-Transpose)
+  - [역행렬](#역행렬Inverse)
+  - [전치행렬](#전치행렬Transpose)
 
 # 행렬과 벡터(Matrices and Vectors)
 <img src="https://user-images.githubusercontent.com/36468143/106710982-2cc24e80-663a-11eb-8e86-c6348166ff4c.png" width="50%">
@@ -70,6 +72,7 @@
 - 항등행렬과의 곱셈에서는 교환법칙이 성립한다.
 
 # 역행렬과 전치행렬(Inverse and Transpose)
+### 역행렬(Inverse)
 <img src="https://user-images.githubusercontent.com/36468143/107152328-aba4e780-69aa-11eb-8f8d-8d62e8a98678.png" width="50%">
 
 - 실수의 역수 : 3(-1) 은 1/3, 실수를 역수와 곱하면 항등원(1)이 된다. (단, 0은 역수를 가지지 않는다)
