@@ -3,6 +3,8 @@
 - [행렬의 덧셈과 곱셈](#행렬의-덧셈과-곱셈Addition-and-Scalar-Multiplication)
 - [행렬과 벡터의 곱셈](#행렬과-벡터의-곱셈-Matrix-Vector-Multiplication)
 - [행렬간의 곱셈](#행렬간의-곱셈Matrix-Matrix-Multiplication)
+- [행렬곱의 속성](#행렬곱의-속성Matrix-Multiplication-Properties)
+
 
 # 행렬과 벡터(Matrices and Vectors)
 <img src="https://user-images.githubusercontent.com/36468143/106710982-2cc24e80-663a-11eb-8e86-c6348166ff4c.png" width="50%">
@@ -52,3 +54,16 @@
 
 - 4개의 집 값을 4개의 가설함수에 모두 적용할 수 있다.
 
+# 행렬곱의 속성(Matrix Multiplication Properties)
+
+- 행렬과 스칼라의 곱셈은 교환법칙이 성립한다.
+- 행렬간의 곱셈은 교환법칙이 성립하지 않는다.
+- 행렬간의 결합벅칙은 성립한다. (곱하는 순서 상관x)
+
+### 항등 행렬(identity matrix)
+
+<img src="https://user-images.githubusercontent.com/36468143/107151870-52d44f80-69a8-11eb-846e-6fa291b16fe8.png" width="50%">
+
+- 항등값 : 어떠한 수 z에 대해서 다음수식을 만족한다. 1xz = zx1 
+- 항등행렬 : IxA = AxI. I로 표시함. 대각선이 1이고 나머지는 0으로 채워져있다.
+- 항등행렬과의 곱셈에서는 교환법칙이 성립한다.
