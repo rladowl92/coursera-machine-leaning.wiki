@@ -5,3 +5,6 @@ Welcome to the coursera-machine-leaning wiki!
   - [ML:Linear Regression with One Variable](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Linear-Regression-with-One-Variable)
   - [ML:Gradient-Descent](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Gradient-Descent)
   - [ML:Linear-Algebra-Review](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Linear-Algebra-Review)
+
+* 2주차
+  - [ML:Linear Regression with Multiple Variables]
