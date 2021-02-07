@@ -2,7 +2,7 @@
 - [행렬과 벡터](#행렬과-벡터Matrices-and-Vectors)
 - [행렬의 덧셈과 곱셈](#행렬의-덧셈과-곱셈Addition-and-Scalar-Multiplication)
 - [행렬과 벡터의 곱셈](#행렬과-벡터의-곱셈-Matrix-Vector-Multiplication)
-- [행렬간의 곱셈](#행렬간의-곱셈(Matrix-Matrix-Multiplication)
+- [행렬간의 곱셈](#행렬간의-곱셈Matrix-Matrix-Multiplication)
 
 # 행렬과 벡터(Matrices and Vectors)
 <img src="https://user-images.githubusercontent.com/36468143/106710982-2cc24e80-663a-11eb-8e86-c6348166ff4c.png" width="50%">
