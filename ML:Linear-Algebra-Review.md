@@ -4,7 +4,8 @@
 - [행렬과 벡터의 곱셈](#행렬과-벡터의-곱셈-Matrix-Vector-Multiplication)
 - [행렬간의 곱셈](#행렬간의-곱셈Matrix-Matrix-Multiplication)
 - [행렬곱의 속성](#행렬곱의-속성Matrix-Multiplication-Properties)
-
+  - [항등 행렬](#항등-행렬identity-matrix)
+- [역행렬과 전치행렬](#역행렬과-전치행렬Inverse-and-Transpose)
 
 # 행렬과 벡터(Matrices and Vectors)
 <img src="https://user-images.githubusercontent.com/36468143/106710982-2cc24e80-663a-11eb-8e86-c6348166ff4c.png" width="50%">
@@ -67,3 +68,16 @@
 - 항등값 : 어떠한 수 z에 대해서 다음수식을 만족한다. 1xz = zx1 
 - 항등행렬 : IxA = AxI. I로 표시함. 대각선이 1이고 나머지는 0으로 채워져있다.
 - 항등행렬과의 곱셈에서는 교환법칙이 성립한다.
+
+# 역행렬과 전치행렬(Inverse and Transpose)
+<img src="https://user-images.githubusercontent.com/36468143/107152328-aba4e780-69aa-11eb-8f8d-8d62e8a98678.png" width="50%">
+
+- 실수의 역수 : 3(-1) 은 1/3, 실수를 역수와 곱하면 항등원(1)이 된다. (단, 0은 역수를 가지지 않는다)
+- 행렬과 역행렬을 곱하면 항등행렬이 된다.
+- mxm 행렬만 역행렬을 가질 수 있다. (행과 열의 수가 같은 행렬을 정방행렬이라고 부른다)
+- 모든 원소가 0으로 이루어진 행렬은 역행렬을 가지지 않는다.
+
+### 전치행렬(Transpose)
+<img src="https://user-images.githubusercontent.com/36468143/107152516-ba3fce80-69ab-11eb-877f-d9c02437033a.png" width="50%">
+
+- 행과 열이 바뀐것
