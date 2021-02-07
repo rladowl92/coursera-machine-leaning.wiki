@@ -2,6 +2,7 @@
 - [행렬과 벡터](#행렬과-벡터Matrices-and-Vectors)
 - [행렬의 덧셈과 곱셈](#행렬의-덧셈과-곱셈Addition-and-Scalar-Multiplication)
 - [행렬과 벡터의 곱셈](#행렬과-벡터의-곱셈-Matrix-Vector-Multiplication)
+- [행렬간의 곱셈](#행렬간의-곱셈(Matrix-Matrix-Multiplication)
 
 # 행렬과 벡터(Matrices and Vectors)
 <img src="https://user-images.githubusercontent.com/36468143/106710982-2cc24e80-663a-11eb-8e86-c6348166ff4c.png" width="50%">
@@ -40,3 +41,8 @@
 - 결과로는 4차원 벡터가 나오며, 집들의 예측 가격을 나타내는 행렬 Y로 사용할 수 있다.
 
 
+# 행렬간의 곱셈(Matrix-Matrix Multiplication)
+![image](https://user-images.githubusercontent.com/36468143/107151101-33d3be80-69a4-11eb-8a2a-c1a035ecde9c.png)
+- 2x3 행렬 곱하기 3x2 행렬의 결과는 2x2 행렬이 된다.
+- mxn 행렬 곱하기 nxo 행렬의 결과는 mxo 행렬이 된다.
+- 행렬간의 곱셈은 앞행열의 열(n)과 뒤행렬의 행(n)의 크기가 반듯이 일치해야한다.
