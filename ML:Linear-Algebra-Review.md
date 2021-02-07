@@ -42,7 +42,11 @@
 
 
 # 행렬간의 곱셈(Matrix-Matrix Multiplication)
-![image](https://user-images.githubusercontent.com/36468143/107151101-33d3be80-69a4-11eb-8a2a-c1a035ecde9c.png)
+<img src="https://user-images.githubusercontent.com/36468143/107151101-33d3be80-69a4-11eb-8a2a-c1a035ecde9c.png" width="50%">
 - 2x3 행렬 곱하기 3x2 행렬의 결과는 2x2 행렬이 된다.
 - mxn 행렬 곱하기 nxo 행렬의 결과는 mxo 행렬이 된다.
 - 행렬간의 곱셈은 앞행열의 열(n)과 뒤행렬의 행(n)의 크기가 반듯이 일치해야한다.
+
+<img src="https://user-images.githubusercontent.com/36468143/107151422-dd677f80-69a5-11eb-8e20-cb47ab0b3071.png" width="50%">
+- 4개의 집 값을 4개의 가설함수에 모두 적용할 수 있다.
+
