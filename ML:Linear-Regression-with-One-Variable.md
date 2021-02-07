@@ -50,16 +50,10 @@ J(0)= (1-0)^2 + (2-0)^2 + (3-0)^2 = 1+4+9 = 14/2*3 = **14/6**
 * cost function 의 최소값이 1이므로  θ=1
 
 # 등고선 그래프(Contour Plot)
-가설함수의 파라미터가 2개가 되면 (2차함수) 비용함수의 그래프는 등고선그래프로 표현할수있다.
+- 가설함수의 파라미터가 2개가 되면 (2차함수) 비용함수의 그래프는 등고선그래프로 표현할수있다.
+- J(θ0,θ1)의 등고선 그래프
+<img src="https://user-images.githubusercontent.com/36468143/107152703-ab0d5080-69ac-11eb-9f70-33059fc3ad32.png" width="50%">
 
-J(θ0,θ1)의 등고선 그래프
-
-![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/26RZhJ34EeaiZBL80Yza_A_0f38a99c8ceb8aa5b90a5f12136fdf43_Screenshot-2016-10-29-01.14.57.png?expiry=1612310400000&hmac=7JYEGDZ5cCebKrY-rKZ9tmNMmMUayoRPhnm7xy3TEWc)
-
-J함수의 높이는 cost를 나타내며, 같은 라인이면 같은 cost를 갖는다.
-
-![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/hsGgT536Eeai9RKvXdDYag_2a61803b5f4f86d4290b6e878befc44f_Screenshot-2016-10-29-09.59.41.png?expiry=1612310400000&hmac=eP7tL2i5G_uaupL-ok4V9CLXjaQpyIHlDSsNEgU1HZk)
-
-θ0=250과 θ1=0.12은 cost function 그래프에서 원의 가장 안쪽에 있어서 최솟값과 가까워졌다.
-
-이 파라미터를 적용한 h(x)에서 각 점들과 가설함수의 차이의 제곱의 합이 가장 최솟값이 되는 것을 알수있다.
+- J함수의 높이는 cost를 나타내며, 같은 라인이면 같은 cost를 갖는다.
+- θ0=250과 θ1=0.12은 cost function 그래프에서 원의 가장 안쪽에 있어서 최솟값과 가까워졌다.
+- 이 파라미터를 적용한 h(x)에서 각 점들과 가설함수의 차이의 제곱의 합이 가장 최솟값이 되는 것을 알수있다.
