@@ -13,25 +13,27 @@ cost가 가장 낮은 지역을 찾기위해 임의의 지점에서 출발하여
 
 시작지점에 따라 다른 지역 최솟값에 도달할 수 있다.
  
-![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/bn9SyaDIEeav5QpTGIv-Pg_0d06dca3d225f3de8b5a4a7e92254153_Screenshot-2016-11-01-23.48.26.png?expiry=1612396800000&hmac=BrJQ0jOJarBHO4DKsVMpkJC43CdC86JpYIRneJ5CEcE)
+<img src="https://user-images.githubusercontent.com/36468143/107398210-bf835180-6b42-11eb-828a-19ab4ca37101.png" width="500px">
+
+
 
 기울기 하강 알고리즘은 다음과 같이 표현한다. (알파는 훈련비율, 그 옆은 미분계수)
 
-![image](https://user-images.githubusercontent.com/36468143/106574757-a72d9880-657e-11eb-8db7-827b49ef2246.png)
+<img src="https://user-images.githubusercontent.com/36468143/106574757-a72d9880-657e-11eb-8db7-827b49ef2246.png" width="500px">
 
 여기서 := 는 대입 연산자이다. (= 는 비교연산자)
 
 
 # 선형회귀의 기울기하강(Gradient Descent for Linear Regression)
 
-![image](https://user-images.githubusercontent.com/36468143/106574837-c0cee000-657e-11eb-9d8a-5025bbb5ed10.png)
+<img src="(https://user-images.githubusercontent.com/36468143/106574837-c0cee000-657e-11eb-9d8a-5025bbb5ed10.png" width="500px">
 
 θ0과 θ1은 동시에 업데이트 되어야한다.
 
 업데이트 된 θ0을 θ1에 적용해서 계산할 경우 완전히 다른 결과가 나온다.
 
 # Quiz
-![image](https://user-images.githubusercontent.com/36468143/106576568-a5fd6b00-6580-11eb-9328-a7ea28defc59.png)
+<img src="https://user-images.githubusercontent.com/36468143/106576568-a5fd6b00-6580-11eb-9328-a7ea28defc59.png" width="800px">
 
 θ0=1, θ1=2
 
@@ -66,7 +68,7 @@ J(θ1)의 그래프를 보자.
 # 볼록함수(Convex Function)
 선형회귀에서는 항상 이런 볼록함수만 나온다.
 
-![image](https://user-images.githubusercontent.com/36468143/106605905-c63f2100-65a4-11eb-9248-4b3ba6511bdd.png)
+<img src="https://user-images.githubusercontent.com/36468143/106605905-c63f2100-65a4-11eb-9248-4b3ba6511bdd.png" width="500px">
 
 따라서 기울기 하강은 항상 전역 최적값을 향하게 된다. (지역 최솟값x)
 
