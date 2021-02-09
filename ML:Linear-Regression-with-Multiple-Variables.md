@@ -44,5 +44,10 @@ n>=1 일때
 <img src="https://user-images.githubusercontent.com/36468143/107392964-901e1600-6b3d-11eb-8cae-367d100cb297.png" width="500px">
 
 
+# Feature scaling
+
+**idea : feature의 크기를 같게 만들어라.**
+
+서로 다른 feature의 범위가 같다면 gradient descent는 더 빠르게 수렴할 수 있다.
 
 
