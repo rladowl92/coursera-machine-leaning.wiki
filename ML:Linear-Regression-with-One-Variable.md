@@ -46,7 +46,8 @@ J(0)= (1-0)^2 + (2-0)^2 + (3-0)^2 = 1+4+9 = 14/2*3 = **14/6**
 ***
 ### J(θ)의 그래프
 
-![image](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/fph0S5tTEeajtg5TyD0vYA_9b28bdfeb34b2d4914d0b64903735cf1_Screenshot-2016-10-26-01.09.05.png?expiry=1612310400000&hmac=rzDhLUDkK4JwFIxQCqlZ5Tq0BJq-BNP_mZQL77lRdL4)
+![image](https://user-images.githubusercontent.com/36468143/107397371-f016bb80-6b41-11eb-850d-fb9d7f14facd.png)
+
 * cost function 의 최소값이 1이므로  θ=1
 
 # 등고선 그래프(Contour Plot)
