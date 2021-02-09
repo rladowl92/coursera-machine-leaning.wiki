@@ -15,7 +15,7 @@
 # 가설함수(Hypothesis Function)
 다음은 가장 기본적인 선형함수이다.
 
-![image](https://user-images.githubusercontent.com/36468143/106346816-26ac3500-62fd-11eb-89c0-07294c3fe775.png)
+<img src="https://user-images.githubusercontent.com/36468143/106346816-26ac3500-62fd-11eb-89c0-07294c3fe775.png" width="300px">
 
 - 단일변량 선형회귀(Linear Regression with One Variable) : 하나의 값 x로 모든 가격을 예측함. 
 
@@ -24,7 +24,7 @@ h(θ) function: θ0=2, θ1=2 이면 hθ(x)=2+2x 이다.
 # 비용함수(Cost Function)
 비용함수를 사용하면 주어진 데이터에 가장 가까운 일차함수 그래프를 알아낼 수 있다.​
 
-![image](https://user-images.githubusercontent.com/36468143/106372782-8c102c80-63b6-11eb-8bb3-515903ca4c59.png)
+<img src="https://user-images.githubusercontent.com/36468143/106372782-8c102c80-63b6-11eb-8bb3-515903ca4c59.png" width="700px">
 
 예측된 값과 실제 값의 차의 제곱의 합, 계산을 쉽게하기위해 1/2m을 곱함(어떤 값의 반을 최소화하는 것은 θ0,θ1값을 최소화 하는것과 같다)
 
@@ -37,8 +37,9 @@ h(θ) function: θ0=2, θ1=2 이면 hθ(x)=2+2x 이다.
 ***
 
 # Quiz)
-![image](https://user-images.githubusercontent.com/36468143/106426525-1c2e9e80-64a9-11eb-80bd-34688ac14793.png)
-![image](https://user-images.githubusercontent.com/36468143/106426562-2e104180-64a9-11eb-879a-7dbbfe65c5d1.png)
+<img src="https://user-images.githubusercontent.com/36468143/106426525-1c2e9e80-64a9-11eb-80bd-34688ac14793.png" width="700px">
+<br>
+<img src="https://user-images.githubusercontent.com/36468143/106426562-2e104180-64a9-11eb-879a-7dbbfe65c5d1.png" width="300px">
 
 J(0)= (1-0)^2 + (2-0)^2 + (3-0)^2 = 1+4+9 = 14/2*3 = **14/6**
 
@@ -46,14 +47,14 @@ J(0)= (1-0)^2 + (2-0)^2 + (3-0)^2 = 1+4+9 = 14/2*3 = **14/6**
 ***
 ### J(θ)의 그래프
 
-![image](https://user-images.githubusercontent.com/36468143/107397371-f016bb80-6b41-11eb-850d-fb9d7f14facd.png)
+<img src="https://user-images.githubusercontent.com/36468143/107397371-f016bb80-6b41-11eb-850d-fb9d7f14facd.png" width="300px">
 
 * cost function 의 최소값이 1이므로  θ=1
 
 # 등고선 그래프(Contour Plot)
 - 가설함수의 파라미터가 2개가 되면 (2차함수) 비용함수의 그래프는 등고선그래프로 표현할수있다.
 - J(θ0,θ1)의 등고선 그래프
-<img src="https://user-images.githubusercontent.com/36468143/107152703-ab0d5080-69ac-11eb-9f70-33059fc3ad32.png" width="50%">
+<img src="https://user-images.githubusercontent.com/36468143/107152703-ab0d5080-69ac-11eb-9f70-33059fc3ad32.png" width="800px">
 
 - J함수의 높이는 cost를 나타내며, 같은 라인이면 같은 cost를 갖는다.
 - θ0=250과 θ1=0.12은 cost function 그래프에서 원의 가장 안쪽에 있어서 최솟값과 가까워졌다.
