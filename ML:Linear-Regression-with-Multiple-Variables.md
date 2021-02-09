@@ -1,8 +1,10 @@
 ### 목차
-- [다변량 선형회귀](#다변량-선형회귀Linear-Regression-with-Multiple-Variables)
+- [다항회귀](#다항회귀Linear-Regression-with-Multiple-Variables)
+- [비용함수](#비용함수Cost-function)
+- [기울기 하강](#기울기-하강Gradient-Descent-for-Multiple-Variables)
 
 
-# 다변량 선형회귀(Linear Regression with Multiple Variables)
+# 다항회귀(Linear Regression with Multiple Variables)
 
 m = 학습 예제의 개수
 
@@ -26,4 +28,21 @@ feature가 n개이면 다음과 같이 가설함수를 만들수 있다. (x0=1 �
 
 # 비용함수(Cost function)
 
-θ = n+1차원의 벡터
+θ를 n+1차원의 벡터로 표기하면 비용함수는 다음과 같다.
+
+![image](https://user-images.githubusercontent.com/36468143/107392259-d58e1380-6b3c-11eb-8a8f-ded8e9d9ac5c.png)
+
+
+# 기울기 하강(Gradient Descent for Multiple Variables)
+
+n>=1 일때 
+
+![image](https://user-images.githubusercontent.com/36468143/107392561-2a318e80-6b3d-11eb-8a58-6d2730a35b42.png)
+
+축약하면 다음과 같이 표현할수있다.
+
+![image](https://user-images.githubusercontent.com/36468143/107392964-901e1600-6b3d-11eb-8cae-367d100cb297.png)
+
+
+
+
