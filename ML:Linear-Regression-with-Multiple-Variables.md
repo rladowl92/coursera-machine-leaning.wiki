@@ -10,38 +10,38 @@ m = 학습 예제의 개수
 
 n = Features의 개수
 
-![image](https://user-images.githubusercontent.com/36468143/107387424-25b6a700-6b38-11eb-9601-cce7dc02c7fa.png)
+<img src="https://user-images.githubusercontent.com/36468143/107387424-25b6a700-6b38-11eb-9601-cce7dc02c7fa.png" width="30px">
  = 모든 feature의 벡터값, 트레이팅 셋의 인덱스
-
-![image](https://user-images.githubusercontent.com/36468143/107387365-16cff480-6b38-11eb-9b9b-51ae1b88e5a0.png)
+<p>
+<img src="https://user-images.githubusercontent.com/36468143/107387365-16cff480-6b38-11eb-9b9b-51ae1b88e5a0.png" width="30px">
  = j번째 feature의 i번째 트레이닝 값
+<p><br><p>
 
+- feature가 n개이면 다음과 같이 가설함수를 만들수 있다. (x0=1 이므로 쎄타0에는 x를 생략할수있다.)
 
-feature가 n개이면 다음과 같이 가설함수를 만들수 있다. (x0=1 이므로 쎄타0에는 x를 생략할수있다.)
+<img src="https://user-images.githubusercontent.com/36468143/107388792-88f50900-6b39-11eb-82a9-3dfd292a6ae1.png" width="400px">
 
-![image](https://user-images.githubusercontent.com/36468143/107388792-88f50900-6b39-11eb-82a9-3dfd292a6ae1.png)
+- 벡터로 나타내면 다음과 같이 표현할 수 있다.
 
-벡터로 나타내면 다음과 같이 표현할 수 있다.
-
-![image](https://user-images.githubusercontent.com/36468143/107389218-f43edb00-6b39-11eb-864c-9e54cb254fa0.png)
+<img src="https://user-images.githubusercontent.com/36468143/107389218-f43edb00-6b39-11eb-864c-9e54cb254fa0.png" width="400px">
 
 
 # 비용함수(Cost function)
 
 θ를 n+1차원의 벡터로 표기하면 비용함수는 다음과 같다.
 
-![image](https://user-images.githubusercontent.com/36468143/107392259-d58e1380-6b3c-11eb-8a8f-ded8e9d9ac5c.png)
+<img src="https://user-images.githubusercontent.com/36468143/107392259-d58e1380-6b3c-11eb-8a8f-ded8e9d9ac5c.png" width="300px">
 
 
 # 기울기 하강(Gradient Descent for Multiple Variables)
 
 n>=1 일때 
 
-![image](https://user-images.githubusercontent.com/36468143/107392561-2a318e80-6b3d-11eb-8a58-6d2730a35b42.png)
+<img src="https://user-images.githubusercontent.com/36468143/107392561-2a318e80-6b3d-11eb-8a58-6d2730a35b42.png" width="400px">
 
 축약하면 다음과 같이 표현할수있다.
 
-![image](https://user-images.githubusercontent.com/36468143/107392964-901e1600-6b3d-11eb-8cae-367d100cb297.png)
+<img src="https://user-images.githubusercontent.com/36468143/107392964-901e1600-6b3d-11eb-8cae-367d100cb297.png" width="500px">
 
 
 
