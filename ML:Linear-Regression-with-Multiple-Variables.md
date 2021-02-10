@@ -52,7 +52,7 @@ n>=1 일때
 - 각 feature의 범위 차이가 크다면 cost function의 모양은 길쭉한 타원모양이 된다.
 - 이 cost function에 gradient descent를 적용한다면, gradient는 오랜 시간 동안 앞 뒤로 진동하며 엄청난 시간이 지나고 나서야 마침내 최소값에 도달할 것이다.
 
-<img src="https://user-images.githubusercontent.com/36468143/107524054-b5238f00-6bf8-11eb-9e0b-7f963a6c034f.png" width="500px">
+<img src="https://user-images.githubusercontent.com/36468143/107524054-b5238f00-6bf8-11eb-9e0b-7f963a6c034f.png" width="700px">
 
 - feature를 0에서 1 사이값이 되도록 나눠주면 cost function이 원에 가까운 모양이되고 올바른 방향으로 최솟값을 찾아갈수있다.
 
