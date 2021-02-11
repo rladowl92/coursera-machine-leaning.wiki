@@ -71,3 +71,9 @@ n>=1 일때
 <img src="https://user-images.githubusercontent.com/36468143/107647567-a6071480-6cbe-11eb-8319-5106ca1ec5df.png" width="700px">
 
 
+# Gradient Descent Tips
+- Gradient Descent가 제대로 동작하는지 디버깅하는 방법
+ : cost function J(θ)의 값은 매 반복마다 감소해야 한다.
+
+- learning rate 알파를 정하는 방법
+
