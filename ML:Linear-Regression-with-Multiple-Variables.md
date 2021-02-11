@@ -5,6 +5,7 @@
 - [Feature scaling](#Feature-scaling)
 - [Mean normalization](#Mean-normalization)
 - [Quiz](#Quiz)
+- [Gradient Descent Tips](#Gradient-Descent-Tips)
 
 
 # 다항회귀(Linear Regression with Multiple Variables)
@@ -72,8 +73,17 @@ n>=1 일때
 
 
 # Gradient Descent Tips
-- Gradient Descent가 제대로 동작하는지 디버깅하는 방법
- : cost function J(θ)의 값은 매 반복마다 감소해야 한다.
+- Debugging gradient descent
+  - J(θ)의 값은 매 반복마다 감소해야 한다.
+  - 그래프를 그려서 적절한 속도로 감소하는 그래프가 나오는지 확인해보면 Gradient Descent가 잘 동작하는지 알수있다.
 
 - learning rate 알파를 정하는 방법
+  - learning rate 알파가 적절하게 작을 때 J(θ)는 매 반복마다 감소한다. 따라서 감소하지 않는다면 알파가 너무 크다는 것이고 알파를 줄이면 된다.
+  - 알파가 너무 작으면 Gradient Descent가 천천히 수렴한다.
+  - 응교수의 추천 알파값 : 0.001, 0.003, 0.01, 0.03, 0.1, 0.3 1 등 3배씩 늘려가며 테스트, 각 알파마다 매 반복 횟수에 따른 J(θ) 그래프를 그리고 빠르게 감소하는 알파값을 선택한다. (+ 가장 작은 알파, 가장 큰 알파를 찾은 뒤 가장 큰 알파에서 하나 작은 알파를 선택한다.)
+
+알파가 너무 큰경우 cost function
+
+<img src="https://user-images.githubusercontent.com/36468143/107657919-f84d3300-6cc8-11eb-9aa7-206cfea36cba.png" width="700px">
+
 
