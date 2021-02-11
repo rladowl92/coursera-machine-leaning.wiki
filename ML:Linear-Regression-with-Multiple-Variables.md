@@ -3,6 +3,8 @@
 - [비용함수](#비용함수Cost-function)
 - [기울기 하강](#기울기-하강Gradient-Descent-for-Multiple-Variables)
 - [Feature scaling](#Feature-scaling)
+- [Mean normalization](#Mean-normalization)
+- [Quiz](#Quiz)
 
 
 # 다항회귀(Linear Regression with Multiple Variables)
@@ -57,5 +59,15 @@ n>=1 일때
 
 - feature를 0에서 1 사이값이 되도록 나눠주면 cost function이 원에 가까운 모양이되고 올바른 방향으로 최솟값을 찾아갈수있다.
 
-**모든 feature가 대략 -1에서 +1사이의 범위가 되도록 나눈다.** (대충 -1과 +1의 근사값이면 어느 값이던 상관없다)
+# Mean normalization
+
+**모든 feature가 대략 -1에서 +1사이의 범위가 되도록 한다.** (대충 -1과 +1의 근사값이면 어느 값이던 상관없다. 100이나 0.0001같이 너무 크거나 작으면 안됌)
+
+<img src="https://user-images.githubusercontent.com/36468143/107647747-d6e74980-6cbe-11eb-9290-159d604805a1.png" width="200px">
+
+- x - 평균값 / (최댓값 - 최솟값)
+
+# Quiz
+<img src="https://user-images.githubusercontent.com/36468143/107647567-a6071480-6cbe-11eb-8319-5106ca1ec5df.png" width="700px">
+
 
