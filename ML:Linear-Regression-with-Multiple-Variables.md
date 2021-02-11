@@ -87,3 +87,20 @@ n>=1 일때
 <img src="https://user-images.githubusercontent.com/36468143/107657919-f84d3300-6cc8-11eb-9aa7-206cfea36cba.png" width="700px">
 
 
+# Features and Polynomial Regression
+
+### Feature를 간단하게 선택하는 방법
+- 여러개의 feature를 하나로 합칠 수 있다. (ex: 집의 길이와 폭을 곱해 하나의 피쳐로 만든다.)
+
+### 다항회귀(Polynomial Regression)
+- 집의 크기를 예측할때 2차함수를 사용하면 증가했다가 다시 감소하는 그래프가 되므로 적합하지 않다.
+- 3차식으로 만들면 집값이 상승하는 결과를 만들수있다.
+- 3차식을 만들기 위해 x를 집의 크기로 잡고 제곱, 3제곱을 해서 3개의 feature를 만들수있다.
+- 이때 3 feature의 차이가 매우 커지므로 feature scaling이 중요하다. (x의 범위가 1 - 1000라면, x제곱은 1 - 1000000, x3제곱은 1 - 1000000000이 된다)
+
+<img src="https://user-images.githubusercontent.com/36468143/107661604-c5a53980-6ccc-11eb-983f-ee00abd33d7d.png" width="700px">
+
+- 제곱근 모델을 만들면 집값이 떨어지지는 않지만 평평해지는 더 나은 모델을 만들 수 있다.
+
+<img src="https://user-images.githubusercontent.com/36468143/107662178-5a0f9c00-6ccd-11eb-9064-b352e0456d21.png" width="300px">
+
