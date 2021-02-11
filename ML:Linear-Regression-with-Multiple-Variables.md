@@ -105,3 +105,10 @@ n>=1 일때
 
 <img src="https://user-images.githubusercontent.com/36468143/107662178-5a0f9c00-6ccd-11eb-9064-b352e0456d21.png" width="300px">
 
+
+
+# Normal Equation
+- J(θ)를 여러번 반복하여 최솟값을 찾는 Gradient Descent와는 달리 
+- Normal Equation을 사용하면 θ의 최적값을 한번에 계산할수있다.
+
+<img src="https://user-images.githubusercontent.com/36468143/107665267-a14b5c00-6cd0-11eb-95c0-fabc1db9181f.png" width="700px">
