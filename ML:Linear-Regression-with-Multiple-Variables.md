@@ -1,5 +1,5 @@
 ### 목차
-- [다항회귀](#다항회귀Linear-Regression-with-Multiple-Variables)
+- [Linear Regression with Multiple Variables](#Linear-Regression-with-Multiple-Variables)
 - [비용함수](#비용함수Cost-function)
 - [기울기 하강](#기울기-하강Gradient-Descent-for-Multiple-Variables)
 - [Feature scaling](#Feature-scaling)
@@ -9,7 +9,7 @@
 - [Features and Polynomial Regression](#Features-and-Polynomial-Regression)
 
 
-# 다항회귀(Linear Regression with Multiple Variables)
+# Linear Regression with Multiple Variables
 
 m = 학습 예제의 개수
 
