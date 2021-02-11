@@ -6,6 +6,7 @@
 - [Mean normalization](#Mean-normalization)
 - [Quiz](#Quiz)
 - [Gradient Descent Tips](#Gradient-Descent-Tips)
+- [Features and Polynomial Regression](#Features-and-Polynomial-Regression)
 
 
 # 다항회귀(Linear Regression with Multiple Variables)
