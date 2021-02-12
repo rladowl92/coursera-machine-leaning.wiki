@@ -7,6 +7,7 @@
 - [Quiz](#Quiz)
 - [Gradient Descent Tips](#Gradient-Descent-Tips)
 - [Features and Polynomial Regression](#Features-and-Polynomial-Regression)
+- [Gradient Descent vs Normal Equation](#Gradient-Descent-vs-Normal-Equation)
 
 
 # Linear Regression with Multiple Variables
