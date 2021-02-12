@@ -112,3 +112,10 @@ n>=1 일때
 - Normal Equation을 사용하면 θ의 최적값을 한번에 계산할수있다.
 
 <img src="https://user-images.githubusercontent.com/36468143/107665267-a14b5c00-6cd0-11eb-95c0-fabc1db9181f.png" width="700px">
+
+# Gradient Descent vs Normal Equation
+- Normal Equation을 사용하면 Feature scaling과 알파가 필요없고 반복이 없다.
+- 전치행렬 계산을 위해 n^3의 시간이 필요하기 때문에 시간이 오래걸린다.
+- 응교수의 추천 feature 개수 n : 1000 까지는 Normal Equation이 빠르다. 10000까지는 계산할수 있지만 느리다.
+
+
