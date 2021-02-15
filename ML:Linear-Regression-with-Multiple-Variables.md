@@ -7,6 +7,7 @@
 - [Quiz](#Quiz)
 - [Gradient Descent Tips](#Gradient-Descent-Tips)
 - [Features and Polynomial Regression](#Features-and-Polynomial-Regression)
+- [Normal Equation](#Normal-Equation)
 - [역행렬이 없는 경우(Normal Equation Noninvertibility)](#역행렬이-없는-경우Normal-Equation-Noninvertibility)
 
 
