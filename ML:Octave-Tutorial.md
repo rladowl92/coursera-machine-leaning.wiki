@@ -3,7 +3,7 @@
 - [Moving Data Around](#Moving-Data-Around)
 - [Computing on Data](#Computing-on-Data)
 - [Plotting Data](#Plotting-Data)
-- [Control statements: for, while, if statements](#)
+- [Control statements: for, while, if statements](#control-statements-for-while-if-statements)
 - [Functions](#Functions)
 - [Vectorization](#Vectorization)
 
