@@ -2,7 +2,10 @@
 - [Basic Operations](#Basic-Operations)
 - [Moving Data Around](#Moving-Data-Around)
 - [Computing on Data](#Computing-on-Data)
-
+- [Plotting Data](#Plotting-Data)
+- [Control statements: for, while, if statements](#)
+- [Functions](#Functions)
+- [Vectorization](#Vectorization)
 
 
 # Basic Operations
@@ -172,4 +175,118 @@ sum(sum( A .* flipud(eye(9)) ))
 
 % Matrix inverse (pseudo-inverse)
 pinv(A)        % inv(A'*A)*A'
+```
+
+
+# Plotting Data
+```
+%% plotting
+t = [0:0.01:0.98];
+y1 = sin(2*pi*4*t); 
+plot(t,y1);
+y2 = cos(2*pi*4*t);
+hold on;  % "hold off" to turn off
+plot(t,y2,'r');
+xlabel('time');
+ylabel('value');
+legend('sin','cos');
+title('my plot');
+print -dpng 'myPlot.png'
+close;           % or,  "close all" to close all figs
+figure(1); plot(t, y1);
+figure(2); plot(t, y2);
+figure(2), clf;  % can specify the figure number
+subplot(1,2,1);  % Divide plot into 1x2 grid, access 1st element
+plot(t,y1);
+subplot(1,2,2);  % Divide plot into 1x2 grid, access 2nd element
+plot(t,y2);
+axis([0.5 1 -1 1]);  % change axis scale
+
+%% display a matrix (or image) 
+figure;
+imagesc(magic(15)), colorbar, colormap gray;
+% comma-chaining function calls.  
+a=1,b=2,c=3
+a=1;b=2;c=3;
+```
+
+
+
+# Control statements: for, while, if statements
+```
+v = zeros(10,1);
+for i=1:10, 
+    v(i) = 2^i;
+end;
+% Can also use "break" and "continue" inside for and while loops to control execution.
+
+i = 1;
+while i <= 5,
+  v(i) = 100; 
+  i = i+1;
+end
+
+i = 1;
+while true, 
+  v(i) = 999; 
+  i = i+1;
+  if i == 6,
+    break;
+  end;
+end
+
+if v(1)==1,
+  disp('The value is one!');
+elseif v(1)==2,
+  disp('The value is two!');
+else
+  disp('The value is not one or two!');
+end
+```
+
+# Functions
+functionName.m
+```
+function y = squareThisNumber(x)
+
+y = x^2;
+```
+
+1) 파일 위치로 이동하여 불러오기
+```
+    % Navigate to directory:
+    cd /path/to/function
+
+    % Call the function:
+    functionName(args)
+```
+
+2) path를 추가하여 불러오기
+```
+    % To add the path for the current session of Octave:
+    addpath('/path/to/function/')
+
+    % To remember the path for future sessions of Octave, after executing addpath above, also do:
+    savepath
+```
+
+리턴값이 여러개 일 경우
+```
+function [y1, y2] = squareandCubeThisNo(x)
+    y1 = x^2
+    y2 = x^3
+
+[a,b] = squareandCubeThisNo(x)
+```
+
+
+# Vectorization
+```
+prediction = 0.0;
+for j = 1:n+1,
+  prediction += theta(j) * x(j);
+end;
+
+prediction = theta' * x;
+
 ```
