@@ -19,5 +19,5 @@
 ```
 - 분류 문제(classification)는 우리가 예측하려는 값이 적은 수의 이산 값만 취한다는 점을 제외하면 회귀 문제(regression)와 같다.
 - 이진 분류 문제(Binary Classification): y가 0과 1의 두 값만 가질 수 있음.
-
+<img src="https://user-images.githubusercontent.com/36468143/108642667-05003100-74ea-11eb-80b5-c181c2ad2d1b.png" width="200px">
 
