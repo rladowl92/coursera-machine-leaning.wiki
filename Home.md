@@ -11,5 +11,6 @@ Welcome to the coursera-machine-leaning wiki!
   - [ML:Octave-Tutorial](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Octave-Tutorial)
 
 * 3주차
-  - [ML:Logistic Regression](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Logistic-Regression)
+  - ML:Logistic Regression
+    - [Classification and Representation]()
   - ML:Regularization
