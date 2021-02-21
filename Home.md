@@ -10,6 +10,6 @@ Welcome to the coursera-machine-leaning wiki!
   - [ML:Linear Regression with Multiple Variables](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Linear-Regression-with-Multiple-Variables)
   - [ML:Octave-Tutorial](https://github.com/rladowl92/coursera-machine-leaning/wiki/ML:Octave-Tutorial)
 
-# 3주차
+* 3주차
   - ML:Logistic Regression
   - ML:Regularization
