@@ -12,3 +12,10 @@
 
 
 # Cost function
+- logistic regression의 cost function
+
+<img src="https://user-images.githubusercontent.com/36468143/108784673-427cc100-75b3-11eb-9e1c-3e48f8ff837f.png" width="400px">
+
+- log z 를 뒤집고 y의 범위를 0~1로 짜르면 다음과 같은 그래프가 나온다.
+
+<img src="https://user-images.githubusercontent.com/36468143/108784761-6b9d5180-75b3-11eb-89e8-e6d3b3a8afdd.png" width="700px">
