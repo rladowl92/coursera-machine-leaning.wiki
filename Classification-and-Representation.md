@@ -1,6 +1,6 @@
 목차
 - [이진 분류 문제(Binary Classification)](#이진-분류-문제Binary-Classification)
-- 
+- [Hypothesis](#Hypothesis)
 
 
 # 이진 분류 문제(Binary Classification)
@@ -23,4 +23,17 @@
 ### logistic regression
 - y가 0과 1의 이산적인 값을 가지는 분류 문제(classification)이다. (이름때문에 회귀 문제(regression)로 헷갈리지 말것!)
 <img src="https://user-images.githubusercontent.com/36468143/108642667-05003100-74ea-11eb-80b5-c181c2ad2d1b.png" width="200px">
+
+
+
+# Hypothesis
+
+### Sigmoid Function == Logistic Function
+
+- sigmoid function은 0과 1로 수렴하는 그래프를 가지며 g로 표현한다.
+![image](https://user-images.githubusercontent.com/36468143/108643230-fc5d2a00-74ec-11eb-8c85-314f0c0c47bf.png)
+
+- h(x)를 P(y=1|x;Θ)로 표현할 수 있다. x의 특성을 가질때 파라미터 Θ에 대해 y가 1일 확률을 나타낸다.
+<img src="https://user-images.githubusercontent.com/36468143/108643256-26aee780-74ed-11eb-8eaa-131428a11c0a.png" width="400px">
+
 
