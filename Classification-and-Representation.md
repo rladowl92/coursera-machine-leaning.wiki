@@ -1,6 +1,7 @@
 목차
 - [이진 분류 문제(Binary Classification)](#이진-분류-문제Binary-Classification)
 - [Hypothesis](#Hypothesis)
+- [Decision Boundary](#Decision Boundary)
 
 
 # 이진 분류 문제(Binary Classification)
@@ -37,6 +38,25 @@
 - y가 0일 확률과 1일 확률들은 합이 반드시 1이 된다.
 
 <img src="https://user-images.githubusercontent.com/36468143/108643256-26aee780-74ed-11eb-8eaa-131428a11c0a.png" width="400px">
+
+
+# Decision Boundary 
+- y가 1일 확률을 계산하려면 h의 값이 0.5보다 크거나 같도록 방정식을 만들면된다.
+```
+hθ(x)≥0.5 → y=1
+hθ(x)<0.5 → y=0
+```
+
+- Logistic Function은 입력이 0보다 크거나 같을때 출력이 0.5보다 크거나 같다.
+```
+g(z)≥0.5 when z≥0
+
+hθ(x)=g(θTx)≥0.5 when θTx≥0
+
+θTx≥0 ⇒ y=1
+θTx<0 ⇒ y=0
+```
+
 
 
 
