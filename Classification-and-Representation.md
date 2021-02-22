@@ -34,6 +34,9 @@
 ![image](https://user-images.githubusercontent.com/36468143/108643230-fc5d2a00-74ec-11eb-8c85-314f0c0c47bf.png)
 
 - h(x)를 P(y=1|x;Θ)로 표현할 수 있다. x의 특성을 가질때 파라미터 Θ에 대해 y가 1일 확률을 나타낸다.
+- y가 0일 확률과 1일 확률들은 합이 반드시 1이 된다.
+
 <img src="https://user-images.githubusercontent.com/36468143/108643256-26aee780-74ed-11eb-8eaa-131428a11c0a.png" width="400px">
+
 
 
