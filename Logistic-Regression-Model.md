@@ -16,6 +16,13 @@
 
 <img src="https://user-images.githubusercontent.com/36468143/108784673-427cc100-75b3-11eb-9e1c-3e48f8ff837f.png" width="400px">
 
-- log z 를 뒤집고 y의 범위를 0~1로 짜르면 다음과 같은 그래프가 나온다.
 
-<img src="https://user-images.githubusercontent.com/36468143/108784761-6b9d5180-75b3-11eb-89e8-e6d3b3a8afdd.png" width="700px">
+- -log z 를 만들기 위해 log z 를 뒤집고 y의 범위를 0~1로 짜르면 다음과 같은 그래프가 나온다.
+
+<img src="https://user-images.githubusercontent.com/36468143/108784761-6b9d5180-75b3-11eb-89e8-e6d3b3a8afdd.png" width="650px">
+<img src="https://user-images.githubusercontent.com/36468143/108785619-211cd480-75b5-11eb-8345-52673c834264.png" width="250px">
+
+- y=1인 경우 가설을 정확하게 예측한다면 h(x)=1이고 cost=0이 된다.
+- 반대의 경우 비용은 무한대가 된다.
+<img src="https://user-images.githubusercontent.com/36468143/108785007-ecf4e400-75b3-11eb-82ea-5bfd1fc90544.png" width="400px">
+
