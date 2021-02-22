@@ -13,6 +13,6 @@ Welcome to the coursera-machine-leaning wiki!
 * 3주차
   - ML:Logistic Regression
     - [Classification and Representation](https://github.com/rladowl92/coursera-machine-leaning/wiki/Classification-and-Representation)
-    - Logistic Regression Model
+    - [Logistic Regression Model](https://github.com/rladowl92/coursera-machine-leaning/wiki/Logistic-Regression-Model)
     - Multiclass Classification
   - ML:Regularization
