@@ -1,7 +1,7 @@
 목차
 - [이진 분류 문제(Binary Classification)](#이진-분류-문제Binary-Classification)
 - [Hypothesis](#Hypothesis)
-- [Decision Boundary](#Decision Boundary)
+- [Decision Boundary](#Decision-Boundary)
 
 
 # 이진 분류 문제(Binary Classification)
