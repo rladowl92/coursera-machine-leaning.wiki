@@ -30,7 +30,13 @@
 # Simplified Cost Function
 
 - y=0,1 일때의 두 식을 다음과 같이 합칠 수 있다.
-<img src="https://user-images.githubusercontent.com/36468143/108787051-4a8b2f80-75b8-11eb-8b55-a7d993fbbadf.png" width="400px">
+<img src="https://user-images.githubusercontent.com/36468143/108787051-4a8b2f80-75b8-11eb-8b55-a7d993fbbadf.png" width="500px">
 
+- 이 식을 logistic regression의 cost function에 대입하면 다음과 같다.
+- 이 cost function은 볼록함수의 특성을 갖기때문에 logistic regression을 적용할때 필수적인 방법이다.
+<img src="https://user-images.githubusercontent.com/36468143/108787345-e5840980-75b8-11eb-9d73-0e796ff596ab.png" width="500px">
+
+- 벡터화된 식은 다음과 같다.
+<img src="https://user-images.githubusercontent.com/36468143/108787773-c5087f00-75b9-11eb-8789-2d57c6d72b07.png" width="500px">
 
 # Gradient Descent
