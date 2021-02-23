@@ -2,7 +2,7 @@
 - [Cost fucntion](#Cost-function)
 - [Simplified Cost Function](#Simplified-Cost-Function)
 - [Gradient Descent](#Gradient-Descent)
-
+- [Advanced Optimization](#Advanced-Optimization)
 
 
 <img src="https://user-images.githubusercontent.com/36468143/108783976-b5853800-75b1-11eb-9a0a-6fa775f6da71.png" width="700px">
@@ -51,3 +51,4 @@
 <img src="https://user-images.githubusercontent.com/36468143/108788967-87592580-75bc-11eb-888f-c6fcd96abf63.png" width="300px">
 
 
+# Advanced Optimization
