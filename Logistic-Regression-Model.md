@@ -1,7 +1,7 @@
 목차
-- [Cost fucntion](Cost-function)
-- 
-
+- [Cost fucntion](#Cost-function)
+- [Simplified Cost Function](#Simplified-Cost-Function)
+- [Gradient Descent](#Gradient-Descent)
 
 
 
@@ -26,3 +26,11 @@
 - 반대의 경우 비용은 무한대가 된다.
 <img src="https://user-images.githubusercontent.com/36468143/108785007-ecf4e400-75b3-11eb-82ea-5bfd1fc90544.png" width="400px">
 
+
+# Simplified Cost Function
+
+- y=0,1 일때의 두 식을 다음과 같이 합칠 수 있다.
+<img src="https://user-images.githubusercontent.com/36468143/108787051-4a8b2f80-75b8-11eb-8b55-a7d993fbbadf.png" width="400px">
+
+
+# Gradient Descent
