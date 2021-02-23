@@ -34,9 +34,20 @@
 
 - 이 식을 logistic regression의 cost function에 대입하면 다음과 같다.
 - 이 cost function은 볼록함수의 특성을 갖기때문에 logistic regression을 적용할때 필수적인 방법이다.
-<img src="https://user-images.githubusercontent.com/36468143/108787345-e5840980-75b8-11eb-9d73-0e796ff596ab.png" width="500px">
+<img src="https://user-images.githubusercontent.com/36468143/108787345-e5840980-75b8-11eb-9d73-0e796ff596ab.png" width="600px">
 
 - 벡터화된 식은 다음과 같다.
-<img src="https://user-images.githubusercontent.com/36468143/108787773-c5087f00-75b9-11eb-8789-2d57c6d72b07.png" width="500px">
+<img src="https://user-images.githubusercontent.com/36468143/108787773-c5087f00-75b9-11eb-8789-2d57c6d72b07.png" width="400px">
 
 # Gradient Descent
+- 선형회귀(linear regression)와 업데이트 규칙은 동일하지만 hypothesis의 정의가 다르다.
+<img src="https://user-images.githubusercontent.com/36468143/108788767-1d408080-75bc-11eb-8422-14d76cd26f33.png" width="300px">
+
+- linear regression과 logistic regression의 h(x) 비교
+<img src="https://user-images.githubusercontent.com/36468143/108789101-e159eb00-75bc-11eb-9624-e434641647bf.png" width="300px">
+
+
+- 벡터화 식은 다음과 같다.
+<img src="https://user-images.githubusercontent.com/36468143/108788967-87592580-75bc-11eb-888f-c6fcd96abf63.png" width="300px">
+
+
