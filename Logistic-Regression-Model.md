@@ -52,3 +52,40 @@
 
 
 # Advanced Optimization
+최적화 알고리즘의 종류는 다음과 같다.
+- Gradient Descent
+- Conjugate gradient
+- BFGS
+- L-BFGS
+
+Advanced Optimization의 장점
+- 알파를 설정하지 않아도 된다.
+- 최적의 알파를 자동으로 선택하므로 Gradient Descent보다 빠르게 수렴한다.
+
+단점
+- Gradient Descent보다 훨씬 복잡하다.
+
+이런 알고리즘은 직접 개발하지말고 라이브러리를 사용하세요!
+
+- cost function 함수는 j와 gradient 벡터를 반환한다.
+```
+function [jVal, gradient] = costFunction(theta)
+  jVal = [...code to compute J(theta)...];
+  gradient = [...code to compute derivative of J(theta)...];
+end
+```
+
+<img src="https://user-images.githubusercontent.com/36468143/108924547-2db92f80-767e-11eb-8d22-3748e500eccf.png" width="400px">
+
+<img src="https://user-images.githubusercontent.com/36468143/108924622-4e818500-767e-11eb-8555-c6119361e49f.png" width="600px">
+
+
+- octave에서는 fminunc라는 Optimization 알고리즘을 제공한다.
+- optimiset에서 Gradient Descent를 선택하고 파라미터를 받을것이며(on) 최대 반복횟수를 100으로 설정한다.
+- fminunc의 매개변수로 @는 위에서 정의한 cost function의 포인터를 제공한다.
+```
+options = optimset('GradObj', 'on', 'MaxIter', 100);
+initialTheta = zeros(2,1);
+   [optTheta, functionVal, exitFlag] = fminunc(@costFunction, initialTheta, options);
+```
+
