@@ -54,6 +54,10 @@
 # 편미분
 Partial derivative of J(θ)
 
+<img src="https://user-images.githubusercontent.com/36468143/108958260-14cc7080-76b6-11eb-8bc3-a69a5cab5360.png" width="500px">
+<img src="https://user-images.githubusercontent.com/36468143/108958316-26ae1380-76b6-11eb-98fd-a01cd6300044.png" width="200px">
+
+
 - 벡터화
 <img src="https://user-images.githubusercontent.com/36468143/108957887-9243b100-76b5-11eb-9b49-51b998b77aad.png" width="300px">
 
