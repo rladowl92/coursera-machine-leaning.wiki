@@ -50,6 +50,10 @@
 - 벡터화 식은 다음과 같다.
 <img src="https://user-images.githubusercontent.com/36468143/108788967-87592580-75bc-11eb-888f-c6fcd96abf63.png" width="300px">
 
+Partial derivative of J(θ)
+- 벡터화
+<img src="https://user-images.githubusercontent.com/36468143/108957887-9243b100-76b5-11eb-9b49-51b998b77aad.png" width="300px">
+
 
 # Advanced Optimization
 최적화 알고리즘의 종류는 다음과 같다.
