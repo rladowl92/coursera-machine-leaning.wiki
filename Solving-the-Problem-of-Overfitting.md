@@ -64,4 +64,5 @@
 
 # Regularized Linear Regression
 <img src="https://user-images.githubusercontent.com/36468143/109321828-f375ab00-7894-11eb-9d6f-01b531bafc82.png" width="700px">
+
 - theta0은 정규화에서 제외한다.
