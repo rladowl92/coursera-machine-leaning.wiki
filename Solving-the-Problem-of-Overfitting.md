@@ -3,6 +3,7 @@
 - [Addressing overfitting](#Addressing-overfitting)
 - [정규화(regularization)](#정규화regularization)
 - [Cost Function](#Cost-Function)
+- [Regularized Linear Regression](#Regularized-Linear-Regression)
 
 # 과적합(overfitting)
 - 많은 특성들이 존재할 때 가설이 학습용 데이터에서만 잘 맞고 새로운 데이터에 대한 일반화된 예측은 잘 못하는 경우.
@@ -59,3 +60,8 @@
 - 정규화를 사용하면 2차함수가 아닌 곡선을 얻게된다.
 - 람다를 너무 크게 설정하면 직선이 되버려서 과소적합이 될수있다.
 - 정규화가 잘 잘동하려면 람다도 잘 선택해야한다.
+
+
+# Regularized Linear Regression
+<img src="https://user-images.githubusercontent.com/36468143/109321828-f375ab00-7894-11eb-9d6f-01b531bafc82.png" width="700px">
+- theta0은 정규화에서 제외한다.
