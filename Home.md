@@ -16,4 +16,4 @@ Welcome to the coursera-machine-leaning wiki!
     - [Logistic Regression Model](https://github.com/rladowl92/coursera-machine-leaning/wiki/Logistic-Regression-Model)
     - [Multiclass Classification](https://github.com/rladowl92/coursera-machine-leaning/wiki/Multiclass-Classification)
   - ML:Regularization
-    - Solving the Problem of Overfitting
+    - [Solving the Problem of Overfitting](https://github.com/rladowl92/coursera-machine-leaning/wiki/Solving-the-Problem-of-Overfitting)
