@@ -1,5 +1,8 @@
-
-
+목차
+- [과적합(overfitting)](#과적합overfitting)
+- [Addressing overfitting](#Addressing-overfitting)
+- [정규화(regularization)](#정규화regularization)
+- [Cost Function](#Cost-Function)
 
 # 과적합(overfitting)
 - 많은 특성들이 존재할 때 가설이 학습용 데이터에서만 잘 맞고 새로운 데이터에 대한 일반화된 예측은 잘 못하는 경우.
@@ -43,7 +46,7 @@
 - 과적합 가능성이 적다.
 
 
-# cost function
+# Cost Function
 
 <img src="https://user-images.githubusercontent.com/36468143/109317926-95df5f80-7890-11eb-9cd2-e5b226c599b6.png" width="400px">
 
