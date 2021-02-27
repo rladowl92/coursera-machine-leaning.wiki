@@ -77,7 +77,13 @@
 - L은 (n+1)×(n+1)차원의 단위행렬(identity matrix)이다.
 - m < n이면 X'*X는 비가역적이지만 λ*L을 더하면 역행렬을 만들수있게된다.
 
-<img src="https://user-images.githubusercontent.com/36468143/109390079-db646100-7952-11eb-97db-871570477c72.png" width="700px">
+<img src="https://user-images.githubusercontent.com/36468143/109390079-db646100-7952-11eb-97db-871570477c72.png" width="600px">
 
 - 비가역성(non-invertibility) 또는 단수(singular) : 특성보다 예제가 더 적은 경우.  (정규화를 하면 해결됌)
 
+
+# Regularized Logistic Regression
+
+<img src="https://user-images.githubusercontent.com/36468143/109390807-06e94a80-7957-11eb-9402-37525f1402dc.png" width="700px">
+
+- theta0은 그대로, theta1 부터 정규화식을 추가한다.
