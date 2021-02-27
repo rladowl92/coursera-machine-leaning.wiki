@@ -71,3 +71,13 @@
 
 
 # Normal Equation
+
+<img src="https://user-images.githubusercontent.com/36468143/109390151-30a07280-7953-11eb-8e7e-377d0c0907fe.png" width="300px">
+
+- L은 (n+1)×(n+1)차원의 단위행렬(identity matrix)이다.
+- m < n이면 X'*X는 비가역적이지만 λ*L을 더하면 역행렬을 만들수있게된다.
+
+<img src="https://user-images.githubusercontent.com/36468143/109390079-db646100-7952-11eb-97db-871570477c72.png" width="700px">
+
+- 비가역성(non-invertibility) 또는 단수(singular) : 특성보다 예제가 더 적은 경우.  (정규화를 하면 해결됌)
+
