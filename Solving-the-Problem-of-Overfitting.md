@@ -4,6 +4,7 @@
 - [정규화(regularization)](#정규화regularization)
 - [Cost Function](#Cost-Function)
 - [Regularized Linear Regression](#Regularized-Linear-Regression)
+- [Normal Equation](#Normal-Equation)
 
 # 과적합(overfitting)
 - 많은 특성들이 존재할 때 가설이 학습용 데이터에서만 잘 맞고 새로운 데이터에 대한 일반화된 예측은 잘 못하는 경우.
@@ -66,4 +67,7 @@
 <img src="https://user-images.githubusercontent.com/36468143/109375373-9d8a1d00-78ff-11eb-9066-dfe3432f0653.png" width="700px">
 
 - theta0은 정규화에서 제외한다.
-- thetaj에 1보다 약간 작은 값을 곱한다.
+- thetaj에 1보다 약간 작은 값을 곱한다. -> thetaj를 축소시키는 효과를 얻을 수 있다.
+
+
+# Normal Equation
