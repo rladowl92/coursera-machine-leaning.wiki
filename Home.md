@@ -17,3 +17,9 @@ Welcome to the coursera-machine-leaning wiki!
     - [Multiclass Classification](https://github.com/rladowl92/coursera-machine-leaning/wiki/Multiclass-Classification)
   - ML:Regularization
     - [Solving the Problem of Overfitting](https://github.com/rladowl92/coursera-machine-leaning/wiki/Solving-the-Problem-of-Overfitting)
+
+* 4주차
+  - ML:Neural Networks: Representation
+    - Motivations
+    - Neural Networks
+    - Applications
