@@ -63,6 +63,7 @@
 
 
 # Regularized Linear Regression
-<img src="https://user-images.githubusercontent.com/36468143/109321828-f375ab00-7894-11eb-9d6f-01b531bafc82.png" width="700px">
+<img src="https://user-images.githubusercontent.com/36468143/109375373-9d8a1d00-78ff-11eb-9066-dfe3432f0653.png" width="700px">
 
 - theta0은 정규화에서 제외한다.
+- thetaj에 1보다 약간 작은 값을 곱한다.
