@@ -30,7 +30,7 @@
 
 <img src="https://user-images.githubusercontent.com/36468143/109426460-22288880-7a31-11eb-8699-b7e893d0e177.png" width="500px">
 
-- 뇌에서 촉각을 차단하고 시각 자료만 받아들인다면 그것을 학습하여 알고리즘을 만들수있다.
+- 뇌는 촉각을 차단하고 시각 자료만 받아들인다면 그것을 학습하여 알고리즘을 만들수있다.
 
 <img src="https://user-images.githubusercontent.com/36468143/109426840-f8706100-7a32-11eb-8666-f96722983e00.png" width="500px">
 
