@@ -1,4 +1,7 @@
-
+목차
+- [Neuron model : Logistic unit](#Neuron-model--Logistic-unit)
+- [Neural Network](#Neural-Network)
+- [표기방법(notation)](#표기방법notation)
 
 
 # Neuron model : Logistic unit
