@@ -35,3 +35,12 @@
 
 - a(2)1은 sigmoid 함수/sigmoid activation 함수/logistics activation 함수 라고 한다. (sigmoid 함수로 계산함)
 - theta 차원 계산 예제) layer1은 2개의 인풋노드, layer2는 4개의 activation 노드가 있을때 theta는 4x3행렬이 된다. (sj=2, sj+1=4) 
+
+
+<img src="https://user-images.githubusercontent.com/36468143/109734328-2ce74700-7c04-11eb-9f01-8c2c36a0f76e.png" width="700px">
+
+- z를 벡터로 표기할 수 있다.
+- bias unit을 추가하면 a(2)의 차원은 1 증가한다.
+
+- 정리하면 다음과 같은 식으로 나타낼수있다.
+<img src="https://user-images.githubusercontent.com/36468143/109734866-18577e80-7c05-11eb-9cbc-889503cf262c.png" width="200px">
