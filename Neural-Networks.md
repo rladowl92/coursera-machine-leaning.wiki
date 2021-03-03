@@ -2,7 +2,7 @@
 - [Neuron model : Logistic unit](#Neuron-model--Logistic-unit)
 - [Neural Network](#Neural-Network)
 - [표기방법(notation)](#표기방법notation)
-
+- [vectorized implementation](#vectorized-implementation)
 
 # Neuron model : Logistic unit
 - 다음은 하나의 뉴런이 동작하는 방식을 단순하게 표현한 모델이다.
@@ -36,11 +36,15 @@
 - a(2)1은 sigmoid 함수/sigmoid activation 함수/logistics activation 함수 라고 한다. (sigmoid 함수로 계산함)
 - theta 차원 계산 예제) layer1은 2개의 인풋노드, layer2는 4개의 activation 노드가 있을때 theta는 4x3행렬이 된다. (sj=2, sj+1=4) 
 
+# vectorized implementation
 
 <img src="https://user-images.githubusercontent.com/36468143/109734328-2ce74700-7c04-11eb-9f01-8c2c36a0f76e.png" width="700px">
 
-- z를 벡터로 표기할 수 있다.
 - bias unit을 추가하면 a(2)의 차원은 1 증가한다.
+- 이전 레이어의 아웃풋이 다음 레이어의 인풋으로 들어간다.
 
-- x=a(1)이라면 다음과 같은 식으로 나타낼수있다.
+- x=a(1)일때 z를 벡터식으로 나타낼수있다.
 <img src="https://user-images.githubusercontent.com/36468143/109734866-18577e80-7c05-11eb-9cbc-889503cf262c.png" width="200px">
+
+- h(x)에 대해 한줄로 정리하면 다음과 같다.
+<img src="https://user-images.githubusercontent.com/36468143/109736669-0e834a80-7c08-11eb-9a8a-508faa632dff.png" width="300px">
