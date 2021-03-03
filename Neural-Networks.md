@@ -42,5 +42,5 @@
 - z를 벡터로 표기할 수 있다.
 - bias unit을 추가하면 a(2)의 차원은 1 증가한다.
 
-- 정리하면 다음과 같은 식으로 나타낼수있다.
+- x=a(1)이라면 다음과 같은 식으로 나타낼수있다.
 <img src="https://user-images.githubusercontent.com/36468143/109734866-18577e80-7c05-11eb-9cbc-889503cf262c.png" width="200px">
