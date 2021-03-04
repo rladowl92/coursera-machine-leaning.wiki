@@ -30,7 +30,13 @@
 
 # XNOR
 - 다음과 같이 세가지 유닛을 합쳐서 XNOR를 만들수 있다.
-<img src="https://user-images.githubusercontent.com/36468143/109949130-5bf1db80-7d1e-11eb-8f4c-43ad29fd292b.png" width="600px">
+
+<img src="https://user-images.githubusercontent.com/36468143/109951507-1c78be80-7d21-11eb-9723-2b10bc5ef5af.png" width="200px">
 
 - hidden layer의 결과를 한번더 OR 하여 최종 h(x)를 구할수있다.
+
+<img src="https://user-images.githubusercontent.com/36468143/109949130-5bf1db80-7d1e-11eb-8f4c-43ad29fd292b.png" width="600px">
+
+
+
 
