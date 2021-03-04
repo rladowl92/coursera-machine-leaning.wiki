@@ -39,4 +39,9 @@
 
 
 
+# Multiclass Classification
+- 자동차의 종류 분류 (자동차가 아닌것, 자동차, 오토바이, 트럭) : y= 4차원의 벡터가 됌.
+<img src="https://user-images.githubusercontent.com/36468143/109953953-1506e480-7d24-11eb-8611-fe8b3abea825.png" width="700px">
 
+- 결과는 다음과 같이 나타난다.
+<img src="https://user-images.githubusercontent.com/36468143/109954233-70d16d80-7d24-11eb-8d83-7bf1655195c9.png" width="200px">
