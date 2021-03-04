@@ -22,4 +22,4 @@ Welcome to the coursera-machine-leaning wiki!
   - ML:Neural Networks: Representation
     - [Motivations](https://github.com/rladowl92/coursera-machine-leaning/wiki/Motivations)
     - [Neural Networks](https://github.com/rladowl92/coursera-machine-leaning/wiki/Neural-Networks)
-    - Applications
+    - [Applications](https://github.com/rladowl92/coursera-machine-leaning/wiki/Applications)
