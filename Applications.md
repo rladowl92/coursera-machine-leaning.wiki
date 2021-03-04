@@ -2,6 +2,7 @@
 - [Non-linear classification example: XOR/XNOR](#non-linear-classification-example-xorxnor)
 - [AND](#AND)
 - [OR](#OR)
+- [XNOR](#XNOR)
 
 # Non-linear classification example: XOR/XNOR
 - 0 또는 1의 값만 갖는 x1과 x2가 있다.
@@ -22,4 +23,14 @@
 # OR
 - 다음은 OR 함수를 계산하는 네트워크이다.
 <img src="https://user-images.githubusercontent.com/36468143/109922455-b54b1200-7d00-11eb-8f94-ced99bef1b94.png" width="600px">
+
+# NOT
+- NOT 결과를 만들기 위해 부정하려는 변수 앞에 큰 - 가중치를 두면된다.
+<img src="https://user-images.githubusercontent.com/36468143/109923891-cac13b80-7d02-11eb-80ea-55e3fb75ada9.png" width="600px">
+
+# XNOR
+- 다음과 같이 세가지 유닛을 합쳐서 XNOR를 만들수 있다.
+<img src="https://user-images.githubusercontent.com/36468143/109949130-5bf1db80-7d1e-11eb-8f4c-43ad29fd292b.png" width="600px">
+
+- hidden layer의 결과를 한번더 OR 하여 최종 h(x)를 구할수있다.
 
