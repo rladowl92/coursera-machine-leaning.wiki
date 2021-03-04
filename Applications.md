@@ -3,6 +3,7 @@
 - [AND](#AND)
 - [OR](#OR)
 - [XNOR](#XNOR)
+- [Multiclass Classification](#Multiclass-Classification)
 
 # Non-linear classification example: XOR/XNOR
 - 0 또는 1의 값만 갖는 x1과 x2가 있다.
