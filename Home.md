@@ -23,3 +23,10 @@ Welcome to the coursera-machine-leaning wiki!
     - [Motivations](https://github.com/rladowl92/coursera-machine-leaning/wiki/Motivations)
     - [Neural Networks](https://github.com/rladowl92/coursera-machine-leaning/wiki/Neural-Networks)
     - [Applications](https://github.com/rladowl92/coursera-machine-leaning/wiki/Applications)
+
+* 5주차
+  - ML:Neural Networks: Learning
+    - Cost Function and Backpropagation
+    - Backpropagation in Practice
+    - Application of Neural Networks
+
