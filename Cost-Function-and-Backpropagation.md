@@ -1,6 +1,7 @@
 목차
 - [Neural Network(Classification)](#Neural-NetworkClassification)
-- [Cost Function](#Cost-Function)
+- [Cost function for regularized logistic regression](#Cost-function-for-regularized-logistic-regression)
+- [Cost function for neural networks](#Cost-function-for-neural-networks)
 
 
 # Neural Network(Classification)
@@ -18,4 +19,10 @@ K = 아웃풋 유닛/클래스 수
 - K개의 output unit
 - sl = K, K>=3 (K가 2라면 one vs all 메소드를 사용할 필요가 없기 때문에)
 
-# Cost Function
+# Cost function for regularized logistic regression
+- logistic regression의 cost function을 최소화 하기위해 cost function에서 1/m을 빼고 정규화항을 더한다.
+- 이 정규화 항에서 J는 1 부터 n까지의 합이다. (bias unit인 theta0 값은 제외하기 때문에)
+<img src="https://user-images.githubusercontent.com/36468143/110340142-4527ed80-806c-11eb-8ea5-c1d28dbfea8a.png" width="700px">
+
+# Cost function for neural networks
+<img src="https://user-images.githubusercontent.com/36468143/110342118-6689d900-806e-11eb-84b8-b0e429b94850.png" width="700px">
