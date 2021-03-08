@@ -2,7 +2,7 @@
 - [Neural Network(Classification)](#Neural-NetworkClassification)
 - [Cost function for regularized logistic regression](#Cost-function-for-regularized-logistic-regression)
 - [Cost function for neural networks](#Cost-function-for-neural-networks)
-
+- [Backpropagation Algorithm](#Backpropagation-Algorithm)
 
 # Neural Network(Classification)
 L = 레이어의 수
@@ -29,3 +29,5 @@ K = 아웃풋 유닛/클래스 수
 - logistic regression과 같은 cost function 식에서 k=1부터 K까지의 합계가 추가된다. (K개의 output에 대한 합계)
 - 정규화 항도 logistic regression과 비슷한 형태를 갖는다. 복잡해보이지만 theta i,j와 l에 대한 합계를 추가하는것 뿐이다. (정규화에서는 bias unit인 theta0 값을 합산하지 않는다)
 <img src="https://user-images.githubusercontent.com/36468143/110342118-6689d900-806e-11eb-84b8-b0e429b94850.png" width="700px">
+
+# Backpropagation Algorithm
