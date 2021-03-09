@@ -30,4 +30,10 @@ K = 아웃풋 유닛/클래스 수
 - 정규화 항도 logistic regression과 비슷한 형태를 갖는다. 복잡해보이지만 theta i,j와 l에 대한 합계를 추가하는것 뿐이다. (정규화에서는 bias unit인 theta0 값을 합산하지 않는다)
 <img src="https://user-images.githubusercontent.com/36468143/110342118-6689d900-806e-11eb-84b8-b0e429b94850.png" width="700px">
 
+# Gradient computation
+- J(Θ)를 최소화하기 위해 Θ를 찾아야한다. Gradient decent나 다른 최적화 알고리즘을 사용해야한다.
+- 입력 매개변수 Θ를 이용해서 J(Θ)를 계산하고 편미분하는 코드를 쓴다.
+- 신경망의 Θ는 실수이다.
+
+
 # Backpropagation Algorithm
