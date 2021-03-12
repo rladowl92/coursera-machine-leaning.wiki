@@ -32,8 +32,25 @@ K = 아웃풋 유닛/클래스 수
 
 # Gradient computation
 - J(Θ)를 최소화하기 위해 Θ를 찾아야한다. Gradient decent나 다른 최적화 알고리즘을 사용해야한다.
-- 입력 매개변수 Θ를 이용해서 J(Θ)를 계산하고 편미분하는 코드를 쓴다.
-- 신경망의 Θ는 실수이다.
+- 입력 매개변수 Θ를 이용해서 J(Θ)를 계산하고 편미분하는 코드를 쓴다. (신경망의 Θ는 실수이다.)
+<img src="https://user-images.githubusercontent.com/36468143/110943496-9bec3a80-837e-11eb-8637-016ab561e593.png" width="100px">
 
+- 미분을 계산하기 위해 Backpropagation Algorithm 알고리즘을 사용한다.
+
+### 순방향 전파(propagation)
+
+<img src="https://user-images.githubusercontent.com/36468143/110942737-93dfcb00-837d-11eb-886b-b116429396ba.png" width="700px">
+
+- 입력 x에 대한 가설을 계산하기 위해 앞으로 전파시켜야한다.
+- Θ(1)과 a(1)을 곱해 z를 계산하고 sigmoid 함수를 적용시키면 a(2)가 된다. 여기에 bias unit을 추가해야함.
+- 이런 순방향 전파를 반복하여 h(x)를 얻을 수 있다.
 
 # Backpropagation Algorithm
+- 각 노드에 대해 delta를 계산하는 것 (delta = l 레이어에 있는 j 노드에 에러가 있는지를 나타냄)
+- 델타는 출력항 중 하나인 a(j)와 훈련세트 y(j)의 차이이다. 
+- 이전 레이어의 델타를 계산하는 공식은 다음과 같다.
+
+<img src="https://user-images.githubusercontent.com/36468143/110949108-8e867e80-8385-11eb-900a-be961f4bffed.png" width="700px">
+
+- 델타1은 없다(첫번째 레이어는 입력항이고 트레이닝 셋이기 때문에 오류가 있을수없음)
+- 델타의 계산을 출력단에서부터 시작해 히든레이어까지 거꾸로 계산하기 때문에 역전파 알고리즘이라고 불린다.
