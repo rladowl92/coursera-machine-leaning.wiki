@@ -3,6 +3,7 @@
 - [Cost function for regularized logistic regression](#Cost-function-for-regularized-logistic-regression)
 - [Cost function for neural networks](#Cost-function-for-neural-networks)
 - [Backpropagation Algorithm](#Backpropagation-Algorithm)
+- [Gradient computation](#Gradient-computation)
 
 # Neural Network(Classification)
 L = 레이어의 수
