@@ -69,3 +69,23 @@ Theta3 = rand(1,11) * (2 * INIT_EPSILON) - INIT_EPSILON;
 - 여기서 사용한 앱실론은 numerical gradient checking 할때 사용하는 앱실론과는 무관하다.
 
 # Putting it Together
+
+1. input unit의 수 : feature x의 크기
+2. output unit의 수 : 클래스 수
+3. 레이어 당 hidden unit의 수 : 많을 수록 좋음
+4. Defaults : hidden unit 1개. 1개 이상인 경우 유닛의 수를 동일하게하는 것이 좋음.
+
+- Training a Neural Network
+1. Random Initialization
+2. h를 얻기 위해 순방향 전파를 구현
+3. cost function 구현
+4. 역전파를 구현하여 편미분 계산
+5. Gradient Checking을 사용하여 역 전파가 작동하는지 확인한 후 Gradient Checking을 비활성화
+6. 세타의 가중치로 비용 함수를 최소화하려면 Gradient decent 또는 내장 최적화 함수를 사용
+
+- forward and back propagation 을 수행할때 모든 훈련 예제를 반복한다.
+```
+for i = 1:m,
+   Perform forward propagation and backpropagation using example (x(i),y(i))
+   (Get activations a(l) and delta terms d(l) for l = 2,...,L
+```
