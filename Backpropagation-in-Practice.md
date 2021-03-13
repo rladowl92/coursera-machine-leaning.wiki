@@ -2,6 +2,8 @@
 - [Advanced optimization](#Advanced-optimization)
 - [Unrolling Parameters](#Unrolling-Parameters)
 - [Gradient Checking](#Gradient-Checking)
+- [Random Initialization](#Random-Initialization)
+- [Putting it Together](#Putting-it-Together)
 
 
 # Advanced optimization
@@ -51,3 +53,19 @@ end;
 - gradApprox ≈ deltaVector
 - gradApprox를 계산하는 코드는 매우느리다.
 - 역전파 알고리즘이 올바른지 확인했다면 gradApprox(numerical gradient checking)를 다시 계산할 필요가 없다. (끄고 돌려라) 
+
+
+# Random Initialization
+- 모든 theta의 가중치를 0으로 초기화한다면 역전파 시 모든 노드가 동일한 값으로 반복적으로 업데이트되기 때문에 작동하지 않는다.
+- 대신 theta 행렬에 대한 가중치를 무작위로 초기화 할 수 있다.
+```
+If the dimensions of Theta1 is 10x11, Theta2 is 10x11 and Theta3 is 1x11.
+
+Theta1 = rand(10,11) * (2 * INIT_EPSILON) - INIT_EPSILON;
+Theta2 = rand(10,11) * (2 * INIT_EPSILON) - INIT_EPSILON;
+Theta3 = rand(1,11) * (2 * INIT_EPSILON) - INIT_EPSILON;
+```
+- 0에서 1사이의 랜던값을 생성하고 -앱실론과 +앱실론 사이의 값이 되도록 세팅한다.
+- 여기서 사용한 앱실론은 numerical gradient checking 할때 사용하는 앱실론과는 무관하다.
+
+# Putting it Together
