@@ -1,6 +1,7 @@
 목차
 - [Advanced optimization](#Advanced-optimization)
 - [Unrolling Parameters](#Unrolling-Parameters)
+- [Gradient Checking](#Gradient-Checking)
 
 
 # Advanced optimization
@@ -22,3 +23,28 @@
 # Gradient Checking
 - 미분을 계산하기 위해 순전파와 역전파를 했다.
 - 그러나 여기에 버그가 생길수 있어서 Gradient Checking을 한다.
+
+<img src="https://user-images.githubusercontent.com/36468143/111021969-3b5b0d00-8413-11eb-8c21-8d43ac95911a.png" width="700px">
+
+- 쎄타를 기준으로 앱실론 만큼 떨어진 두 점의 기울기를 계산하여 얼마나 맞는지를 확인한다.
+- 기울기 = 높이/너비
+- 응교수는 엡실론을 10에서 -4까지 설정한다.
+
+<img src="https://user-images.githubusercontent.com/36468143/111022409-ea98e380-8415-11eb-9b67-064a5f5c6c49.png" width="700px">
+
+- 여러 쎄타 행렬을 사용해서 쎄타j에 대한 미분을 근사할 수 있다.
+- 앱실론값이 너무 작으면 수치 문제가 발생할 수도있다.
+
+- 앱실론을 더하거나 빼기위해 다음과 같이 옥타브 코드를 작성할 수 있다.
+```
+epsilon = 1e-4;
+for i = 1:n,
+  thetaPlus = theta;
+  thetaPlus(i) += epsilon;
+  thetaMinus = theta;
+  thetaMinus(i) -= epsilon;
+  gradApprox(i) = (J(thetaPlus) - J(thetaMinus))/(2*epsilon)
+end;
+
+```
+
