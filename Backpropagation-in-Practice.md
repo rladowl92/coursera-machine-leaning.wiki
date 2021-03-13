@@ -19,4 +19,6 @@
 
 <img src="https://user-images.githubusercontent.com/36468143/111021376-1a90b880-840f-11eb-80ad-4ae64be258d2.png" width="700px">
 
-
+# Gradient Checking
+- 미분을 계산하기 위해 순전파와 역전파를 했다.
+- 그러나 여기에 버그가 생길수 있어서 Gradient Checking을 한다.
