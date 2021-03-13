@@ -89,3 +89,7 @@ for i = 1:m,
    Perform forward propagation and backpropagation using example (x(i),y(i))
    (Get activations a(l) and delta terms d(l) for l = 2,...,L
 ```
+
+- gradient decent는 임의의 초기 지점에서 반복적으로 내리막길을 가는것.
+- backpropagation이 하는 일은 기울기의 방향을 계산하는 것.
+- 따라서 backpropagation을 구현하고 gradient decent 또는 고급 최적화 알고리즘을 적용하여 신경망의 출력 값이 훈련값 y(i)와 거의 일치하는 매개 변수 값을 찾도록 한다.
