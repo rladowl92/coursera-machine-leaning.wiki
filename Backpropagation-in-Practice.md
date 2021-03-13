@@ -50,4 +50,4 @@ end;
 
 - gradApprox ≈ deltaVector
 - gradApprox를 계산하는 코드는 매우느리다.
-- 역전파 알고리즘이 올바른지 확인했다면 gradApprox를 다시 계산할 필요가 없다.
+- 역전파 알고리즘이 올바른지 확인했다면 gradApprox(numerical gradient checking)를 다시 계산할 필요가 없다. (끄고 돌려라) 
