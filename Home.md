@@ -27,6 +27,6 @@ Welcome to the coursera-machine-leaning wiki!
 * 5주차
   - ML:Neural Networks: Learning
     - [Cost Function and Backpropagation](https://github.com/rladowl92/coursera-machine-leaning/wiki/Cost-Function-and-Backpropagation)
-    - Backpropagation in Practice
+    - [Backpropagation in Practice](https://github.com/rladowl92/coursera-machine-leaning/wiki/Backpropagation-in-Practice)
     - Application of Neural Networks
 
