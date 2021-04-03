@@ -31,7 +31,7 @@ Welcome to the coursera-machine-leaning wiki!
 
 * 6주차
   - ML:Advice for Applying Machine Learning
-    - Evaluating a Learning Algorithm
+    - [Evaluating a Learning Algorithm](https://github.com/rladowl92/coursera-machine-leaning/wiki/Evaluating-a-Learning-Algorithm)
     - Bias vs. Variance
   - ML:Machine Learning System Design
     - Building a Spam Classifier
