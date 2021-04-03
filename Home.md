@@ -30,4 +30,13 @@ Welcome to the coursera-machine-leaning wiki!
     - [Backpropagation in Practice](https://github.com/rladowl92/coursera-machine-leaning/wiki/Backpropagation-in-Practice)
 
 * 6주차
+  - ML:Advice for Applying Machine Learning
+    - Evaluating a Learning Algorithm
+    - Bias vs. Variance
+  - ML:Machine Learning System Design
+    - Building a Spam Classifier
+    - Handling Skewed Data
+    - Using Large Data Sets
+
+
 
