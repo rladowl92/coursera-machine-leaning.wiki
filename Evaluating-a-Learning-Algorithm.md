@@ -18,7 +18,7 @@
 
 <img src="https://user-images.githubusercontent.com/36468143/114576432-1974d480-9cb6-11eb-8e42-af984c4e2122.png" width="400px">
 
-- classification의 오차계산 (0/1 misclassification error 라고도 함) : 결과가 0.5를 기준으로 0 또는 1이되기 때문에 평균값을 구한다.
+- classification의 오차계산 (0/1 misclassification error 라고도 함) : 결과가 0.5를 기준으로 0 또는 1이되기 때문에 그 평균값을 구한다.
  
 <img src="https://user-images.githubusercontent.com/36468143/114577613-1af2cc80-9cb7-11eb-9cdd-8d0d53d06b23.png" width="400px">
 
